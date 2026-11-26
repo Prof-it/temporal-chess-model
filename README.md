@@ -75,12 +75,13 @@ tests/                 smoke tests and the checkpoint regression gate
 @inproceedings{dziwniel2026temporal,
   author        = {Dziwniel, Victor and Lu, Tianxiang},
   title         = {Temporal Conditioning for Human Behavioral Cloning in Chess},
-  booktitle     = {Proc. 2026 IEEE Gaming, Entertainment, and Media Conference (GEM)},
+  booktitle     = {Proceedings of the 2026 IEEE Gaming, Entertainment, and Media Conference (GEM)},
   address       = {Berlin, Germany},
   year          = {2026},
   pages         = {1--6},
   publisher     = {IEEE},
   doi           = {10.1109/GEM72276.2026.11747060},
+  url           = {https://arxiv.org/abs/2611.33106},
   eprint        = {2611.33106},
   archivePrefix = {arXiv}
 }
